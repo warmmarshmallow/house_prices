@@ -2,7 +2,7 @@
 
 This project is my solution to Kaggle's **House Prices: Advanced Regression Techniques** competition.
 
-**Competition:** :contentReference[oaicite:0]{index=0}
+**Competition:**
 
 ## Overview
 
