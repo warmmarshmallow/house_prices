@@ -49,13 +49,9 @@ The workflow for this project consists of:
 
 ## Evaluation Metric
 
-Submissions are evaluated using **Root Mean Squared Error (RMSE)** computed on the logarithm of predicted and actual house prices:
+Submissions are evaluated using **Root Mean Squared Error (RMSE)** computed on the logarithm of predicted and actual house prices.
 
-\[
-RMSE=\sqrt{\frac1n\sum_{i=1}^{n}\left(\log(\hat y_i)-\log(y_i)\right)^2}
-\]
-
-Using the logarithm means that percentage errors are treated similarly regardless of whether the home is inexpensive or expensive. :contentReference[oaicite:3]{index=3}
+Using the logarithm means that percentage errors are treated similarly regardless of whether the home is inexpensive or expensive.
 
 ## Learning Objectives
 
@@ -71,7 +67,7 @@ Through this project I practiced:
 
 ## Result
 
-**Best Kaggle Public Leaderboard Score:** **0.16910 (Log RMSE)**
+**Best Kaggle Public Leaderboard Score:** **0.14889 (Log RMSE)**
 
 ## Future Improvements
 
